@@ -1,11 +1,16 @@
 # FloMo 360° — Flower Mound, Texas
 
-A 360° local map of Flower Mound, Texas: **48 spots** — local deals, trails, and neighborhood favorites — in one self-contained page.
+A 360° local map of Flower Mound, Texas: **43 spots** — trails, lakeside parks, food and thrift shops — in one self-contained page.
 
-**Live site:** https://muse.ai/s/flomo-360deg-local-deals-trails-3d-map-wh7nxd8g9xixlxu/l5iNm-h9WCc_Q0lLvU8xUIOHD5bmMugeazi1fpmSpBQ
+**Live site:** https://gregcarlson-dev.github.io/flomo/
+
+## Version 1.1 — December 29, 2026
+
+- Removed expired, date-stamped garage-sale pins; the sales note now links to current weekly listings instead
+- Removed the novelty "Windows XP" map style for a cleaner, professional set of map styles (street, satellite, topo)
 
 ## Files
 
 - `index.html` — the complete map in one self-contained file; open it in any modern browser
 
-*Designed and directed by Greg Carlson; built with AI agents. The companion map for Burleson, TX is [BTX 360°](https://github.com/gregcarlson-dev/btx-360-burleson).*
+*Designed and directed by Greg Carlson; built with AI agents.*
